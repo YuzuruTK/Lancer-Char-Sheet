@@ -1,0 +1,15 @@
+[
+  { "id": "tactical_knife", "name": "Tactical Knife", "manufacturer": "GMS", "type": "Melee", "mountType": "Aux", "damage": "1d3+grit kinetic", "range": "Threat 1", "tags": ["Reliable 1"] },
+  { "id": "heavy_charged_blade", "name": "Heavy Charged Blade", "manufacturer": "GMS", "type": "Melee", "mountType": "Heavy", "damage": "2d6+grit energy", "range": "Threat 1", "tags": ["AP"] },
+  { "id": "pistol", "name": "Pistol", "manufacturer": "GMS", "type": "Ranged", "mountType": "Aux", "damage": "1d3+grit kinetic", "range": "Range 5", "tags": [] },
+  { "id": "assault_rifle", "name": "Assault Rifle", "manufacturer": "GMS", "type": "Ranged", "mountType": "Main", "damage": "1d6+grit kinetic", "range": "Range 10", "tags": ["Reliable 1"] },
+  { "id": "heavy_machine_gun", "name": "Heavy Machine Gun", "manufacturer": "GMS", "type": "Ranged", "mountType": "Heavy", "damage": "1d6+grit kinetic", "range": "Range 15", "tags": ["Loading", "AP"] },
+  { "id": "missile_rack", "name": "Missile Rack", "manufacturer": "GMS", "type": "Launcher", "mountType": "Main", "damage": "1d6+grit explosive", "range": "Range 15 Blast 1", "tags": ["Loading"] },
+  { "id": "thermal_rifle", "name": "Thermal Rifle", "manufacturer": "GMS", "type": "Cannon", "mountType": "Heavy", "damage": "2d6+grit energy", "range": "Range 15 Line 3", "tags": [] },
+  { "id": "nexus_light", "name": "Nexus (Light)", "manufacturer": "GMS", "type": "CQB", "mountType": "Aux", "damage": "1d3+grit energy", "range": "Range 5", "tags": ["Smart"] },
+  { "id": "auto_shotgun", "name": "Auto-Shotgun", "manufacturer": "IPS-N", "type": "CQB", "mountType": "Main", "damage": "1d6+grit kinetic", "range": "Range 5 Cone 3", "tags": [] },
+  { "id": "kinetic_hammer", "name": "Kinetic Hammer", "manufacturer": "IPS-N", "type": "Melee", "mountType": "Heavy", "damage": "2d6+grit kinetic", "range": "Threat 1", "tags": ["Knockback 1", "Reliable 2"] },
+  { "id": "plasma_rifle", "name": "Plasma Rifle", "manufacturer": "Harrison Armory", "type": "Cannon", "mountType": "Heavy", "damage": "2d6+grit energy", "range": "Range 20", "tags": ["AP", "Heat (Self) 2"] },
+  { "id": "ssc_death_knell", "name": "Death's Knell", "manufacturer": "SSC", "type": "Melee", "mountType": "Main", "damage": "1d6+grit energy", "range": "Threat 3", "tags": ["AP"] },
+  { "id": "horus_voidsword", "name": "Void Scythe", "manufacturer": "HORUS", "type": "Melee", "mountType": "Heavy", "damage": "2d6+grit void", "range": "Threat 3", "tags": ["AP", "Seeking"] }
+]

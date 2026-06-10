@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0a0c0f;
+    color: #e8eaed;
+    font-family: 'Inter', sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #12161b;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e2530;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  .field-label {
+    @apply font-mono text-xs text-[#6b7280] uppercase tracking-widest mb-1;
+  }
+
+  .field-input {
+    @apply w-full bg-[#0a0c0f] border border-[#1e2530] rounded px-3 py-2 text-[#e8eaed] font-mono text-sm
+           focus:outline-none focus:border-[#c1440e] focus:ring-1 focus:ring-[#c1440e]/30
+           placeholder:text-[#6b7280]/50 transition-colors duration-150;
+  }
+
+  .field-select {
+    @apply field-input cursor-pointer;
+  }
+
+  .card {
+    @apply bg-[#12161b] border border-[#1e2530] rounded-lg p-4;
+  }
+
+  .section-header {
+    @apply font-mono text-xs text-[#c1440e] uppercase tracking-[0.2em] mb-3 flex items-center gap-2;
+  }
+
+  .section-header::after {
+    content: '';
+    @apply flex-1 h-px bg-[#1e2530];
+  }
+
+  .stat-box {
+    @apply bg-[#0a0c0f] border border-[#1e2530] rounded p-3 text-center;
+  }
+
+  .stat-value {
+    @apply font-mono text-xl font-bold text-[#e8eaed];
+  }
+
+  .stat-label {
+    @apply font-mono text-[10px] text-[#6b7280] uppercase tracking-widest mt-1;
+  }
+
+  .btn {
+    @apply font-mono text-xs uppercase tracking-widest px-4 py-2 rounded border transition-all duration-150 cursor-pointer;
+  }
+
+  .btn-primary {
+    @apply btn bg-[#c1440e]/10 border-[#c1440e] text-[#c1440e] hover:bg-[#c1440e] hover:text-white;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent border-[#1e2530] text-[#6b7280] hover:border-[#4fc3f7] hover:text-[#4fc3f7];
+  }
+
+  .btn-danger {
+    @apply btn bg-transparent border-red-900/50 text-red-600 hover:bg-red-900/20;
+  }
+
+  .tag {
+    @apply font-mono text-[10px] px-2 py-0.5 rounded-sm uppercase tracking-wider;
+  }
+
+  .number-input {
+    @apply bg-[#0a0c0f] border border-[#1e2530] rounded w-14 h-9 text-center font-mono text-sm text-[#e8eaed]
+           focus:outline-none focus:border-[#c1440e] transition-colors;
+  }
+}
+
+@keyframes pulse-heat {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+@keyframes scan-line {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+.heat-pulse {
+  animation: pulse-heat 2s ease-in-out infinite;
+}
+
+.frame-online {
+  animation: pulse-heat 1.5s ease-in-out 3;
+}

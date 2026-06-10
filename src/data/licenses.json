@@ -1,0 +1,15 @@
+[
+  { "manufacturer": "IPS-N", "name": "Raleigh", "rank1Unlocks": ["Raleigh Frame I"], "rank2Unlocks": ["Kinetic Hammer", "Breaching Charge"], "rank3Unlocks": ["Raleigh Frame III", "Bulwark Mods"] },
+  { "manufacturer": "IPS-N", "name": "Lancaster", "rank1Unlocks": ["Lancaster Frame I", "Repair Drone"], "rank2Unlocks": ["Redundant Repair Systems"], "rank3Unlocks": ["Lancaster Frame III"] },
+  { "manufacturer": "IPS-N", "name": "Nelson", "rank1Unlocks": ["Nelson Frame I", "Assault Hardpoints"], "rank2Unlocks": ["Nelson Frame II"], "rank3Unlocks": ["Nelson Frame III", "Assault Brace"] },
+  { "manufacturer": "IPS-N", "name": "Tortuga", "rank1Unlocks": ["Tortuga Frame I", "Fortress Protocol"], "rank2Unlocks": ["Tortuga Frame II", "Bastion Shield"], "rank3Unlocks": ["Tortuga Frame III"] },
+  { "manufacturer": "SSC", "name": "Mourning Cloak", "rank1Unlocks": ["Mourning Cloak Frame I", "Mimic Mesh"], "rank2Unlocks": ["Death's Knell", "Ghostweave Coating"], "rank3Unlocks": ["Mourning Cloak Frame III"] },
+  { "manufacturer": "SSC", "name": "Swallowtail", "rank1Unlocks": ["Swallowtail Frame I", "Markerlight"], "rank2Unlocks": ["Swallowtail Frame II", "Sisyphus NHP"], "rank3Unlocks": ["Swallowtail Frame III"] },
+  { "manufacturer": "SSC", "name": "Atlas", "rank1Unlocks": ["Atlas Frame I", "Sword/Shield"], "rank2Unlocks": ["Atlas Frame II", "Sword Dance Protocol"], "rank3Unlocks": ["Atlas Frame III"] },
+  { "manufacturer": "Harrison Armory", "name": "Black Witch", "rank1Unlocks": ["Black Witch Frame I", "Gravity Projector"], "rank2Unlocks": ["Punisher Charge Rifle", "Orbiting Death"], "rank3Unlocks": ["Black Witch Frame III"] },
+  { "manufacturer": "Harrison Armory", "name": "Genghis", "rank1Unlocks": ["Genghis Frame I", "Plasma Torch"], "rank2Unlocks": ["Plasma Rifle", "Incendiary Fuel Rods"], "rank3Unlocks": ["Genghis Frame III"] },
+  { "manufacturer": "Harrison Armory", "name": "Tokugawa", "rank1Unlocks": ["Tokugawa Frame I", "Superior Heat Venting"], "rank2Unlocks": ["Plasma Blade", "Redundant Systems"], "rank3Unlocks": ["Tokugawa Frame III"] },
+  { "manufacturer": "HORUS", "name": "Balor", "rank1Unlocks": ["Balor Frame I", "Balor Swarm"], "rank2Unlocks": ["Puppet System", "Living Metal"], "rank3Unlocks": ["Balor Frame III"] },
+  { "manufacturer": "HORUS", "name": "Goblin", "rank1Unlocks": ["Goblin Frame I", "Goblincore v2.89"], "rank2Unlocks": ["Hacker's Armory", "Metahook"], "rank3Unlocks": ["Goblin Frame III"] },
+  { "manufacturer": "HORUS", "name": "Pegasus", "rank1Unlocks": ["Pegasus Frame I", "Interdiction Field"], "rank2Unlocks": ["Void Scythe", "Fade Cloak"], "rank3Unlocks": ["Pegasus Frame III"] }
+]

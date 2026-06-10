@@ -1,0 +1,14 @@
+[
+  { "id": "personalizations", "name": "Personalizations", "manufacturer": "GMS", "spCost": 1, "tags": [], "description": "Custom paint, decals, engravings, and cosmetic modifications. No mechanical effect but allows for personalization." },
+  { "id": "turret_drone", "name": "Turret Drone", "manufacturer": "GMS", "spCost": 2, "tags": ["Drone"], "description": "Deploy a turret drone in an adjacent space. It has 5 HP and can make ranged attacks." },
+  { "id": "shield_drone", "name": "Shield Drone", "manufacturer": "GMS", "spCost": 2, "tags": ["Drone"], "description": "Deploy a shield drone that grants Resistance to ranged attacks to adjacent characters." },
+  { "id": "pattern_a_jager_kopf", "name": "Pattern-A Jäger Kopf", "manufacturer": "IPS-N", "spCost": 2, "tags": ["AI"], "description": "AGNI pattern AI co-pilot focused on targeting solutions. Grants +1 Accuracy on attacks against targets at range." },
+  { "id": "reinforced_cabling", "name": "Reinforced Cabling", "manufacturer": "IPS-N", "spCost": 1, "tags": [], "description": "+2 HP. This system represents structural reinforcement." },
+  { "id": "sentinel_shield_projector", "name": "Sentinel Shield Projector", "manufacturer": "SSC", "spCost": 2, "tags": [], "description": "1/round, as a reaction, grant an adjacent ally Resistance to one incoming attack." },
+  { "id": "markerlight", "name": "Markerlight", "manufacturer": "SSC", "spCost": 1, "tags": ["Unique"], "description": "Paint a target as a quick action (range 15). Allies attacking painted targets gain +1 Accuracy." },
+  { "id": "hunter_killer_drone", "name": "Hunter/Killer Drone", "manufacturer": "Harrison Armory", "spCost": 2, "tags": ["Drone"], "description": "Deploy an aggressive drone that pursues a designated target and deals 1d6 kinetic damage per turn." },
+  { "id": "redundant_systems", "name": "Redundant Systems", "manufacturer": "Harrison Armory", "spCost": 2, "tags": [], "description": "When you would be DESTROYED, instead drop to 1 HP once per scene." },
+  { "id": "horus_goblincore", "name": "Goblincore v2.89", "manufacturer": "HORUS", "spCost": 3, "tags": ["AI", "Unique"], "description": "An unstable HORUS AI package. Grants access to anomalous TECH attacks and unpredictable bonuses." },
+  { "id": "mimic_mesh", "name": "Mimic Mesh", "manufacturer": "SSC", "spCost": 2, "tags": ["Unique"], "description": "As a full action, become INVISIBLE until you attack or take a hostile action." },
+  { "id": "comp_con", "name": "COMP/CON", "manufacturer": "GMS", "spCost": 1, "tags": [], "description": "Standard companion AI system. Assists with logistics, targeting data, and system management." }
+]
