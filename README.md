@@ -1,21 +1,22 @@
 # LANCER: Roguelite
 
-A browser-based, run-based tactical mech RPG inspired by the replayable structure of Pokerogue, set in the universe and combat fantasy of LANCER.
+A browser-based, run-based mech RPG inspired by Pokerogue's replayable structure, set in the universe and combat fantasy of LANCER.
 
-Build a pilot, configure a mech, deploy into a sequence of encounters, adapt your loadout, and see how far your squad can push before the run ends. The goal is to translate the identity of LANCER — pilots, licenses, frames, weapons, systems, and tactical grid combat — into a focused single-player browser experience.
+Create a pilot, configure a single mech, deploy into a sequence of encounters, adapt your build, and see how far you can get before the run ends. The goal is to translate LANCER's identity — pilots, licenses, frames, weapons, systems, and memorable mech designs — into an accessible browser game.
 
-> **Project direction:** this repository currently contains the foundations of a LANCER character-sheet app. The roguelite game described here is the intended evolution of the project; the complete run loop and combat game are not implemented yet.
+> **Project direction:** this repository currently contains the foundations of a LANCER character-sheet app. The roguelite game described here is the intended evolution; the run loop and combat game are not implemented yet.
 
 ## Core Experience
 
 - **Run-based progression:** each expedition is a sequence of encounters with escalating pressure, rewards, and meaningful decisions.
-- **Pilot identity:** create and develop a pilot through skills, triggers, talents, and license progression.
-- **Mech building:** choose a frame and assemble weapons and systems around a combat role.
-- **Tactical encounters:** battles should preserve the positioning, movement, terrain, and action-economy decisions that make LANCER combat distinct.
-- **Adaptation between battles:** use rewards and available resources to repair, refit, or change your approach before deploying again.
-- **Replayability:** procedural encounter composition and varied build paths should make each run feel different.
+- **One pilot, one mech:** the player builds and controls a single mech throughout each encounter.
+- **Mech building:** choose a frame and assemble weapons and systems around a combat style.
+- **Simple turn-based combat:** readable, menu-driven battles inspired by classic monster-battler RPGs, with AI-controlled opponents.
+- **Dialogue choices:** encounters can include contextual dialogue options that influence an enemy's response, reveal information, change the encounter, or open alternative outcomes.
+- **Adaptation between battles:** use rewards and available resources to repair, refit, or change your approach.
+- **Replayability:** varied routes, encounter compositions, rewards, and build paths make each run feel different.
 
-The design should take inspiration from Pokerogue's fast, readable run structure and replayability, while keeping LANCER's own setting, terminology, tactical identity, and original presentation.
+Pokerogue is a reference for the run structure and replayability, not for copied assets, branding, creatures, or systems. The game should retain LANCER's own setting, terminology, and mech-building identity.
 
 ## Current Prototype
 
@@ -43,23 +44,24 @@ Catalog coverage is prototype data and should not be treated as a complete LANCE
 
 ## Intended Gameplay Loop
 
-1. **Prepare:** choose or create a pilot and configure the starting mech.
+1. **Prepare:** choose or create a pilot and configure the single starting mech.
 2. **Deploy:** enter a run with a defined objective and a sequence of combat or event nodes.
-3. **Encounter:** fight tactical battles using mech movement, weapons, systems, terrain, and pilot abilities.
-4. **Recover and choose:** collect rewards, manage repairs/resources, and choose the next route or encounter.
-5. **Develop the build:** unlock or acquire options that change how the mech performs during the current run.
-6. **Conclude the run:** victory, retreat, or defeat ends the expedition; longer-term progression can provide new starting options and goals.
+3. **Encounter:** fight AI-controlled opponents in simple, menu-driven turn-based battles.
+4. **Choose:** use combat actions or contextual dialogue options to influence the encounter.
+5. **Recover and adapt:** collect rewards, manage repairs/resources, and adjust the mech before the next encounter.
+6. **Conclude the run:** victory, retreat, or defeat ends the expedition; longer-term progression may provide new starting options and goals.
 
-This loop is a design target. Exact encounter types, reward economy, run length, permanent progression, and multiplayer scope remain open design decisions.
+The exact encounter types, reward economy, run length, and permanent progression remain open design decisions.
 
 ## Initial Development Priorities
 
-1. Define the smallest playable run: pilot, one mech, a short sequence of encounters, and a clear win/lose condition.
-2. Separate the existing character-sheet model from the new run state and combat state.
-3. Build a readable tactical battlefield suitable for desktop and mobile browsers.
-4. Implement a small, coherent set of frames, weapons, systems, enemies, and encounter maps.
-5. Add run progression, rewards, repair, and a basic between-encounter flow.
-6. Expand content and replayability only after the core loop is fun and stable.
+1. Define the smallest playable run: one pilot, one mech, a short sequence of encounters, and a clear win/lose condition.
+2. Separate the existing character-sheet model from run state and combat state.
+3. Implement a simple turn-based battle loop with a small action menu and basic enemy AI.
+4. Add a first dialogue-choice interaction that can affect an encounter.
+5. Implement a small, coherent set of frames, weapons, systems, enemies, and rewards.
+6. Add run progression, repair, and a basic between-encounter flow.
+7. Expand content and replayability only after the core loop is fun and stable.
 
 ## Tech Stack
 
@@ -69,7 +71,7 @@ This loop is a design target. Exact encounter types, reward economy, run length,
 - TailwindCSS
 - Zod
 
-The current stack is retained as the starting point. Architecture and dependencies may evolve as the tactical game takes shape.
+The current stack is retained as the starting point. Architecture and dependencies may evolve as the game takes shape.
 
 ## Development
 
@@ -88,7 +90,8 @@ The current stack is retained as the starting point. Architecture and dependenci
 ## Design Principles
 
 - **Browser-first:** no desktop installation should be required to play.
-- **Tactical clarity:** show threat, range, movement, line of sight, and effects clearly.
+- **Readable combat:** prioritize clear turns, action choices, enemy intent, and feedback over complex tactical simulation.
 - **Meaningful builds:** frames, licenses, weapons, systems, and pilot choices should create distinct play styles.
-- **Short feedback loops:** keep deployment, encounters, rewards, and decisions readable and satisfying.
+- **One-mech focus:** depth comes from configuring and piloting one machine, not managing a squad.
+- **Dialogue as gameplay:** choices in conversations should have understandable consequences, not be decorative flavor text.
 - **Original expression:** use Pokerogue as a structural reference, not as a source of copied assets, branding, or content.
